@@ -39940,5 +39940,100 @@
       41
     ],
     "autores": []
+  },
+  {
+    "id": 5356,
+    "__str__": "Lei Ordinária Municipal nº 4.715, de 26 de novembro de 2026",
+    "link_detail_backend": "/norma/5356",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-11-26T17:46:40-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5356/lei_no_4715_de_26_de_novembro_de_2026.pdf",
+    "numero": "4715",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-11-26",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui o Selo “Empresa Amiga dos Animais” no Município de Itabirito e dá outras\nprovidências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-11-30T07:10:43.120857-03:00",
+    "data_ultima_atualizacao": "2026-11-30T07:10:43.138351-03:00",
+    "ip": "189.90.249.57",
+    "ultima_edicao": "2026-11-30T07:10:42.968663-03:00",
+    "tipo": 1,
+    "materia": 25705,
+    "orgao": null,
+    "user": 89,
+    "assuntos": [
+      41
+    ],
+    "autores": []
+  },
+  {
+    "id": 5355,
+    "__str__": "Lei Ordinária Municipal nº 4.714, de 26 de novembro de 2026",
+    "link_detail_backend": "/norma/5355",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-11-26T17:47:13-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5355/lei_no_4714_de_26_de_novembro_de_2026.pdf",
+    "numero": "4714",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-11-26",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Dispõe sobre a possibilidade de autorização para implantação, às expensas do interessado, de\ndispositivo destinado à proteção de imóvel exposto a risco de impacto de veículos no\nMunicípio de Itabirito e dá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-11-30T07:08:48.602613-03:00",
+    "data_ultima_atualizacao": "2026-11-30T07:08:48.621966-03:00",
+    "ip": "189.90.249.57",
+    "ultima_edicao": "2026-11-30T07:08:48.441570-03:00",
+    "tipo": 1,
+    "materia": 25702,
+    "orgao": null,
+    "user": 89,
+    "assuntos": [
+      29,
+      23
+    ],
+    "autores": []
   }
 ]

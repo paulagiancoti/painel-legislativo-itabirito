@@ -7942,5 +7942,113 @@
     "upload_anexo": null,
     "sessao_plenaria": 606,
     "parlamentar": 185
+  },
+  {
+    "id": 673,
+    "__str__": "Dr. Edson (9º orador)",
+    "link_detail_backend": "/sessao/oradorordemdia/673",
+    "metadata": {},
+    "numero_ordem": 9,
+    "url_discurso": "",
+    "observacao": "",
+    "upload_anexo": null,
+    "sessao_plenaria": 607,
+    "parlamentar": 27
+  },
+  {
+    "id": 665,
+    "__str__": "Max Fortes (1º orador)",
+    "link_detail_backend": "/sessao/oradorordemdia/665",
+    "metadata": {},
+    "numero_ordem": 1,
+    "url_discurso": "",
+    "observacao": "",
+    "upload_anexo": null,
+    "sessao_plenaria": 607,
+    "parlamentar": 19
+  },
+  {
+    "id": 666,
+    "__str__": "Anderson do Sou Notícia (2º orador)",
+    "link_detail_backend": "/sessao/oradorordemdia/666",
+    "metadata": {},
+    "numero_ordem": 2,
+    "url_discurso": "",
+    "observacao": "",
+    "upload_anexo": null,
+    "sessao_plenaria": 607,
+    "parlamentar": 33
+  },
+  {
+    "id": 667,
+    "__str__": "Renê Butekus (3º orador)",
+    "link_detail_backend": "/sessao/oradorordemdia/667",
+    "metadata": {},
+    "numero_ordem": 3,
+    "url_discurso": "",
+    "observacao": "",
+    "upload_anexo": null,
+    "sessao_plenaria": 607,
+    "parlamentar": 28
+  },
+  {
+    "id": 668,
+    "__str__": "Rose da Saúde (4º orador)",
+    "link_detail_backend": "/sessao/oradorordemdia/668",
+    "metadata": {},
+    "numero_ordem": 4,
+    "url_discurso": "",
+    "observacao": "",
+    "upload_anexo": null,
+    "sessao_plenaria": 607,
+    "parlamentar": 23
+  },
+  {
+    "id": 669,
+    "__str__": "Manoel da Autoescola (5º orador)",
+    "link_detail_backend": "/sessao/oradorordemdia/669",
+    "metadata": {},
+    "numero_ordem": 5,
+    "url_discurso": "",
+    "observacao": "",
+    "upload_anexo": null,
+    "sessao_plenaria": 607,
+    "parlamentar": 188
+  },
+  {
+    "id": 670,
+    "__str__": "Ezio Pimenta (6º orador)",
+    "link_detail_backend": "/sessao/oradorordemdia/670",
+    "metadata": {},
+    "numero_ordem": 6,
+    "url_discurso": "",
+    "observacao": "",
+    "upload_anexo": null,
+    "sessao_plenaria": 607,
+    "parlamentar": 185
+  },
+  {
+    "id": 671,
+    "__str__": "Danilo Donato do Só Por Hoje (7º orador)",
+    "link_detail_backend": "/sessao/oradorordemdia/671",
+    "metadata": {},
+    "numero_ordem": 7,
+    "url_discurso": "",
+    "observacao": "",
+    "upload_anexo": null,
+    "sessao_plenaria": 607,
+    "parlamentar": 187
+  },
+  {
+    "id": 672,
+    "__str__": "Fernando da Sheila (8º orador)",
+    "link_detail_backend": "/sessao/oradorordemdia/672",
+    "metadata": {},
+    "numero_ordem": 8,
+    "url_discurso": "",
+    "observacao": "",
+    "upload_anexo": null,
+    "sessao_plenaria": 607,
+    "parlamentar": 186
   }
 ]
