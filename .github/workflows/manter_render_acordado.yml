@@ -1,0 +1,49 @@
+name: Manter Render acordado
+
+# Pinga o painel no Render com User-Agent de navegador, para tentar evitar
+# que o plano gratuito hiberne (o cron-job.org não permite trocar o User-Agent).
+# Não faz checkout nem commit — só uma requisição leve ao /_stcore/health.
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'   # a cada 5 min (o GitHub costuma atrasar/pular execuções)
+  workflow_dispatch:         # permite rodar manualmente pela aba Actions
+
+concurrency:
+  group: ping-render
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Ping no /_stcore/health
+        run: |
+          URL="https://painel-legislativo-itabirito.onrender.com/_stcore/health"
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+
+          for tentativa in 1 2 3; do
+            rm -f cabecalhos.txt
+            CODIGO=$(curl -s -o /dev/null -D cabecalhos.txt -w "%{http_code}" \
+              -A "$UA" \
+              -H "Accept: text/html,application/xhtml+xml,*/*;q=0.8" \
+              -H "Accept-Language: pt-BR,pt;q=0.9" \
+              --max-time 90 "$URL") || true
+            ROTA=$(grep -i '^x-render-routing:' cabecalhos.txt 2>/dev/null | tr -d '\r') || true
+            echo "Tentativa $tentativa: HTTP $CODIGO $ROTA"
+
+            if [ "$CODIGO" = "200" ]; then
+              echo "✓ Painel acordado."
+              exit 0
+            fi
+
+            if [ "$tentativa" -lt 3 ]; then
+              sleep 30
+            fi
+          done
+
+          # Termina sem erro de propósito: falhar aqui faria o GitHub mandar
+          # um e-mail a cada 5 minutos. O aviso fica registrado no resumo da execução.
+          echo "::warning::Painel não respondeu 200 após 3 tentativas (último HTTP $CODIGO $ROTA)"
+          exit 0
