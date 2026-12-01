@@ -40035,5 +40035,37 @@
       23
     ],
     "autores": []
+  },
+  {
+    "id": 5357,
+    "__str__": "Lei Ordinária Municipal nº 4.706, de 24 de novembro de 2026",
+    "link_detail_backend": "/norma/5357",
+    "metadata": {},
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5357/lei_no_4706_de_24_de_novembro_de_2026_pl_263.2026.pdf",
+    "numero": "4706",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-11-24",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui diretrizes para o Programa “Vaga Rápida Itabirito”, destinado à implantação de vagas de estacionamento de curta duração em locais estratégicos do Município, e dá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-01T06:33:03.653654-03:00",
+    "data_ultima_atualizacao": "2026-12-01T06:33:03.655231-03:00",
+    "ip": "189.90.249.57",
+    "ultima_edicao": "2026-12-01T06:33:03.490634-03:00",
+    "tipo": 1,
+    "materia": 25219,
+    "orgao": null,
+    "user": 89,
+    "assuntos": [
+      23
+    ],
+    "autores": []
   }
 ]
