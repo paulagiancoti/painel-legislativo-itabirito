@@ -40067,5 +40067,284 @@
       23
     ],
     "autores": []
+  },
+  {
+    "id": 5363,
+    "__str__": "Lei Ordinária Municipal nº 4.721, de 30 de novembro de 2026",
+    "link_detail_backend": "/norma/5363",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-11-30T15:52:04-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5363/lei_no_4721_de_30_de_novembro_de_2026_pl_296.2026.pdf",
+    "numero": "4721",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-11-30",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Estabelece diretrizes para a utilização da musicoterapia como recurso terapêutico\ncomplementar nas ações e nos serviços de saúde no Município de Itabirito/MG e dá outras\nprovidências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-02T07:09:45.704527-03:00",
+    "data_ultima_atualizacao": "2026-12-02T07:09:45.940401-03:00",
+    "ip": "189.90.249.57",
+    "ultima_edicao": "2026-12-02T07:08:05.392999-03:00",
+    "tipo": 1,
+    "materia": 25900,
+    "orgao": null,
+    "user": 89,
+    "assuntos": [
+      2
+    ],
+    "autores": []
+  },
+  {
+    "id": 5362,
+    "__str__": "Lei Ordinária Municipal nº 4.720, de 30 de novembro de 2026",
+    "link_detail_backend": "/norma/5362",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-11-30T15:53:18-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5362/lei_no_4720_de_30_de_novembro_de_2026_pl_295.2026.pdf",
+    "numero": "4720",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-11-30",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui, no âmbito do Município de Itabirito, a celebração da Semana da Pátria.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-02T07:07:43.573723-03:00",
+    "data_ultima_atualizacao": "2026-12-02T07:07:43.593836-03:00",
+    "ip": "189.90.249.57",
+    "ultima_edicao": "2026-12-02T07:07:43.397164-03:00",
+    "tipo": 1,
+    "materia": 25887,
+    "orgao": null,
+    "user": 89,
+    "assuntos": [],
+    "autores": []
+  },
+  {
+    "id": 5361,
+    "__str__": "Lei Ordinária Municipal nº 4.719, de 30 de novembro de 2026",
+    "link_detail_backend": "/norma/5361",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-11-30T15:52:46-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5361/lei_no_4719_de_30_de_novembro_de_2026_pl_292.2026.pdf",
+    "numero": "4719",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-11-30",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui diretrizes para a implantação, ampliação e modernização de Academias ao Ar Livre no Município de Itabirito, com incentivo à prática de atividades físicas, à promoção da saúde e ao bem-estar da população, e dá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-02T06:41:08.698060-03:00",
+    "data_ultima_atualizacao": "2026-12-02T06:41:08.718424-03:00",
+    "ip": "189.90.249.57",
+    "ultima_edicao": "2026-12-02T06:41:08.488756-03:00",
+    "tipo": 1,
+    "materia": 25884,
+    "orgao": null,
+    "user": 89,
+    "assuntos": [
+      2
+    ],
+    "autores": []
+  },
+  {
+    "id": 5360,
+    "__str__": "Lei Ordinária Municipal nº 4.718, de 30 de novembro de 2026",
+    "link_detail_backend": "/norma/5360",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-11-30T15:53:55-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5360/lei_no_4718_de_30_de_novembro_de_2026_pl_288.2026.pdf",
+    "numero": "4718",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-11-30",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui diretrizes para a Política Municipal de Incentivo à Arborização Urbana \"Sombra na \nMinha Calçada\", no âmbito do Município de Itabirito, e dá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-02T06:38:26.342960-03:00",
+    "data_ultima_atualizacao": "2026-12-02T06:38:26.368053-03:00",
+    "ip": "189.90.249.57",
+    "ultima_edicao": "2026-12-02T06:38:26.179520-03:00",
+    "tipo": 1,
+    "materia": 25869,
+    "orgao": null,
+    "user": 89,
+    "assuntos": [
+      4
+    ],
+    "autores": []
+  },
+  {
+    "id": 5359,
+    "__str__": "Lei Ordinária Municipal nº 4.717, de 30 de novembro de 2026",
+    "link_detail_backend": "/norma/5359",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-11-30T15:54:30-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5359/lei_no_4717_de_30_de_novembro_de_2026_pl_287.2026.pdf",
+    "numero": "4717",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-11-30",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui a Semana Municipal do Cavalo Manga-larga Marchador e a inclui no Calendário Oficial de Eventos do Município de Itabirito.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-02T06:36:26.193511-03:00",
+    "data_ultima_atualizacao": "2026-12-02T06:36:26.216169-03:00",
+    "ip": "189.90.249.57",
+    "ultima_edicao": "2026-12-02T06:36:26.029546-03:00",
+    "tipo": 1,
+    "materia": 25805,
+    "orgao": null,
+    "user": 89,
+    "assuntos": [],
+    "autores": []
+  },
+  {
+    "id": 5358,
+    "__str__": "Lei Ordinária Municipal nº 4.716, de 30 de novembro de 2026",
+    "link_detail_backend": "/norma/5358",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-11-30T15:55:03-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5358/lei_no_4716_de_30_de_novembro_de_2026_pl_285.2026.pdf",
+    "numero": "4716",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-11-30",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Dispõe sobre a articulação e o encaminhamento de ocorrências que envolvam simultaneamente proteção ambiental e proteção animal no Município de Itabirito, em complementação à legislação municipal vigente.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-02T06:34:36.824734-03:00",
+    "data_ultima_atualizacao": "2026-12-02T06:34:36.844757-03:00",
+    "ip": "189.90.249.57",
+    "ultima_edicao": "2026-12-02T06:34:36.662400-03:00",
+    "tipo": 1,
+    "materia": 25896,
+    "orgao": null,
+    "user": 89,
+    "assuntos": [
+      4,
+      41
+    ],
+    "autores": []
   }
 ]
