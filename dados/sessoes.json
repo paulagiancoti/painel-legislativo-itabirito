@@ -17121,5 +17121,33 @@
     "sessao_legislativa": 72,
     "legislatura": 41,
     "correspondencias": []
+  },
+  {
+    "id": 610,
+    "__str__": "21ª Sessão Extraordinária da 2ª Sessão Legislativa da 22ª Legislatura",
+    "link_detail_backend": "/sessao/610",
+    "metadata": {},
+    "cod_andamento_sessao": null,
+    "painel_aberto": false,
+    "data_inicio": "2026-12-09",
+    "hora_inicio": "14:00",
+    "hora_fim": "",
+    "numero": 21,
+    "data_fim": "2026-12-09",
+    "url_audio": "",
+    "url_video": "",
+    "upload_pauta": "http://sapl.itabirito.mg.leg.br/media/sapl/public/sessaoplenaria/610/pauta/reuniao_extraordinaria_091226.pdf",
+    "upload_ata": null,
+    "upload_anexo": null,
+    "iniciada": true,
+    "finalizada": false,
+    "interativa": false,
+    "tema_solene": "",
+    "data_ultima_atualizacao": "2026-12-02T14:58:51.120891-03:00",
+    "publicar_pauta": true,
+    "tipo": 2,
+    "sessao_legislativa": 72,
+    "legislatura": 41,
+    "correspondencias": []
   }
 ]
