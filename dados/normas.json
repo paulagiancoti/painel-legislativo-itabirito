@@ -40346,5 +40346,52 @@
       41
     ],
     "autores": []
+  },
+  {
+    "id": 5364,
+    "__str__": "Lei Ordinária Municipal nº 4.722, de 01 de dezembro de 2026",
+    "link_detail_backend": "/norma/5364",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-12-01T15:06:36-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5364/lei_no_4722_de_01_de_dezembro_de_2026_pl_322.2026.pdf",
+    "numero": "4722",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-01",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui o Programa Nota Fiscal Itabiritense, destinado a estimular a emissão de notas fiscais de serviços e de consumo no âmbito do Município de Itabirito e a promover a cidadania fiscal, e dá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-03T09:13:47.387887-03:00",
+    "data_ultima_atualizacao": "2026-12-03T09:13:47.406936-03:00",
+    "ip": "189.90.249.57",
+    "ultima_edicao": "2026-12-03T09:13:46.279727-03:00",
+    "tipo": 1,
+    "materia": 26328,
+    "orgao": null,
+    "user": 89,
+    "assuntos": [
+      11
+    ],
+    "autores": []
   }
 ]
