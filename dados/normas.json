@@ -40393,5 +40393,332 @@
       11
     ],
     "autores": []
+  },
+  {
+    "id": 5371,
+    "__str__": "Lei Ordinária Municipal nº 4.729, de 02 de dezembro de 2026",
+    "link_detail_backend": "/norma/5371",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos:505.479.176-00 1",
+              [
+                "2026-12-02T17:50:13-03:00",
+                "IPM SISTEMAS LTDA"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5371/lei_no_4729_de_02_de_dezembro_de_2026_pl_309.2026.pdf",
+    "numero": "4729",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-02",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Dispõe sobre a iniciativa comunitária “Bairro Amigo dos Animais”, voltada à proteção de cães\ne gatos, à localização de animais desaparecidos, ao reencontro com seus responsáveis e ao incentivo à adoção responsável no Município de Itabirito.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-04T07:23:59.869813-03:00",
+    "data_ultima_atualizacao": "2026-12-04T07:23:59.892817-03:00",
+    "ip": "189.90.249.57",
+    "ultima_edicao": "2026-12-04T07:23:59.705427-03:00",
+    "tipo": 1,
+    "materia": 26017,
+    "orgao": null,
+    "user": 89,
+    "assuntos": [
+      41
+    ],
+    "autores": []
+  },
+  {
+    "id": 5370,
+    "__str__": "Lei Ordinária Municipal nº 4.728, de 02 de dezembro de 2026",
+    "link_detail_backend": "/norma/5370",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos:505.479.176-00 1",
+              [
+                "2026-12-02T17:51:58-03:00",
+                "IPM SISTEMAS LTDA"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5370/lei_no_4728_de_02_de_dezembro_de_2026_pl_308.2026.pdf",
+    "numero": "4728",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-02",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui o Calendário Municipal Integrado de Corridas de Rua e Caminhadas Esportivas no\nMunicípio de Itabirito e dispõe sobre a divulgação de eventos, a transparência das\ninformações e a comunicação de alterações na circulação viária.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-04T07:21:44.705568-03:00",
+    "data_ultima_atualizacao": "2026-12-04T07:21:44.728682-03:00",
+    "ip": "189.90.249.57",
+    "ultima_edicao": "2026-12-04T07:21:44.506111-03:00",
+    "tipo": 1,
+    "materia": 26014,
+    "orgao": null,
+    "user": 89,
+    "assuntos": [
+      7
+    ],
+    "autores": []
+  },
+  {
+    "id": 5369,
+    "__str__": "Lei Ordinária Municipal nº 4.727, de 02 de dezembro de 2026",
+    "link_detail_backend": "/norma/5369",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos:505.479.176-00 1",
+              [
+                "2026-12-02T18:00:43-03:00",
+                "IPM SISTEMAS LTDA"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5369/lei_no_4727_de_02_de_dezembro_de_2026_pl_306.2026.pdf",
+    "numero": "4727",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-02",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Dispõe sobre o uso facultativo do bracelete azul como instrumento auxiliar de identificação de pessoas com diabetes mellitus no Município de Itabirito e dá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-04T07:09:55.143162-03:00",
+    "data_ultima_atualizacao": "2026-12-04T07:09:55.328757-03:00",
+    "ip": "189.90.249.57",
+    "ultima_edicao": "2026-12-04T07:08:47.717727-03:00",
+    "tipo": 1,
+    "materia": null,
+    "orgao": null,
+    "user": 89,
+    "assuntos": [
+      2
+    ],
+    "autores": []
+  },
+  {
+    "id": 5368,
+    "__str__": "Lei Ordinária Municipal nº 4.726, de 02 de dezembro de 2026",
+    "link_detail_backend": "/norma/5368",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos:505.479.176-00 1",
+              [
+                "2026-12-02T17:53:33-03:00",
+                "IPM SISTEMAS LTDA"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5368/lei_no_4726_de_02_de_dezembro_de_2026_pl_305.2026.pdf",
+    "numero": "4726",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-02",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Estabelece diretrizes para o acolhimento, o registro e o encaminhamento de denúncias de\nracismo no ambiente escolar da rede pública municipal de ensino de Itabirito/MG, por meio\ndos canais municipais existentes de atendimento ao cidadão, e dá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-04T07:08:09.028407-03:00",
+    "data_ultima_atualizacao": "2026-12-04T07:08:09.054818-03:00",
+    "ip": "189.90.249.57",
+    "ultima_edicao": "2026-12-04T07:08:08.845825-03:00",
+    "tipo": 1,
+    "materia": 26008,
+    "orgao": null,
+    "user": 89,
+    "assuntos": [],
+    "autores": []
+  },
+  {
+    "id": 5367,
+    "__str__": "Lei Ordinária Municipal nº 4.725, de 02 de dezembro de 2026",
+    "link_detail_backend": "/norma/5367",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos:505.479.176-00 1",
+              [
+                "2026-12-02T17:54:48-03:00",
+                "IPM SISTEMAS LTDA"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5367/lei_no_4725_de_02_de_dezembro_de_2026_pl_304.2026.pdf",
+    "numero": "4725",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-02",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui o Dia Municipal do Cavalo Mangalarga Marchador no Município de Itabirito e dá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-04T06:59:30.454305-03:00",
+    "data_ultima_atualizacao": "2026-12-04T06:59:30.478839-03:00",
+    "ip": "189.90.249.57",
+    "ultima_edicao": "2026-12-04T06:59:30.262161-03:00",
+    "tipo": 1,
+    "materia": 26003,
+    "orgao": null,
+    "user": 89,
+    "assuntos": [
+      25
+    ],
+    "autores": []
+  },
+  {
+    "id": 5366,
+    "__str__": "Lei Ordinária Municipal nº 4.724, de 02 de dezembro de 2026",
+    "link_detail_backend": "/norma/5366",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos:505.479.176-00 1",
+              [
+                "2026-12-02T18:00:00-03:00",
+                "IPM SISTEMAS LTDA"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5366/lei_no_4724_de_02_de_dezembro_de_2026_pl_299.2026.pdf",
+    "numero": "4724",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-02",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui a Semana Municipal da Saúde do Coração e o Dia Municipal da Saúde do Coração, a serem celebrados anualmente no Município de Itabirito, e dá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-04T06:56:51.213532-03:00",
+    "data_ultima_atualizacao": "2026-12-04T06:56:51.237301-03:00",
+    "ip": "189.90.249.57",
+    "ultima_edicao": "2026-12-04T06:56:51.051891-03:00",
+    "tipo": 1,
+    "materia": 25906,
+    "orgao": null,
+    "user": 89,
+    "assuntos": [
+      2
+    ],
+    "autores": []
+  },
+  {
+    "id": 5365,
+    "__str__": "Lei Ordinária Municipal nº 4.723, de 02 de dezembro de 2026",
+    "link_detail_backend": "/norma/5365",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos:505.479.176-00 1",
+              [
+                "2026-12-02T17:54:04-03:00",
+                "IPM SISTEMAS LTDA"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5365/lei_no_4723_de_02_de_dezembro_de_2026_pl_277.2026.pdf",
+    "numero": "4723",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-02",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui a Campanha Municipal “Rafaela Drumond” de Conscientização e Prevenção ao\nAssédio Moral e Sexual no Município de Itabirito.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-04T06:54:52.598004-03:00",
+    "data_ultima_atualizacao": "2026-12-04T06:54:52.622377-03:00",
+    "ip": "189.90.249.57",
+    "ultima_edicao": "2026-12-04T06:54:52.421522-03:00",
+    "tipo": 1,
+    "materia": 25619,
+    "orgao": null,
+    "user": 89,
+    "assuntos": [
+      29
+    ],
+    "autores": []
   }
 ]
