@@ -65974,5 +65974,53 @@
     "parlamentar": 186,
     "tipo_fim_relatoria": null,
     "comissao": 1
+  },
+  {
+    "id": 5551,
+    "__str__": "Projeto de Lei Ordinária nº 330 de 2026 - 19/01/2026",
+    "link_detail_backend": "/materia/relatoria/5551",
+    "metadata": {},
+    "data_designacao_relator": "2026-01-19",
+    "data_destituicao_relator": null,
+    "materia": 26535,
+    "parlamentar": 187,
+    "tipo_fim_relatoria": null,
+    "comissao": 4
+  },
+  {
+    "id": 5552,
+    "__str__": "Projeto de Lei Substitutivo nº 314 de 2026 - 19/01/2026",
+    "link_detail_backend": "/materia/relatoria/5552",
+    "metadata": {},
+    "data_designacao_relator": "2026-01-19",
+    "data_destituicao_relator": null,
+    "materia": 26460,
+    "parlamentar": 187,
+    "tipo_fim_relatoria": null,
+    "comissao": 4
+  },
+  {
+    "id": 5549,
+    "__str__": "Projeto de Lei Ordinária nº 325 de 2026 - 19/01/2026",
+    "link_detail_backend": "/materia/relatoria/5549",
+    "metadata": {},
+    "data_designacao_relator": "2026-01-19",
+    "data_destituicao_relator": null,
+    "materia": 26452,
+    "parlamentar": 187,
+    "tipo_fim_relatoria": null,
+    "comissao": 4
+  },
+  {
+    "id": 5550,
+    "__str__": "Projeto de Lei Ordinária nº 329 de 2026 - 19/01/2026",
+    "link_detail_backend": "/materia/relatoria/5550",
+    "metadata": {},
+    "data_designacao_relator": "2026-01-19",
+    "data_destituicao_relator": null,
+    "materia": 26500,
+    "parlamentar": 187,
+    "tipo_fim_relatoria": null,
+    "comissao": 4
   }
 ]
