@@ -40720,5 +40720,187 @@
       29
     ],
     "autores": []
+  },
+  {
+    "id": 5375,
+    "__str__": "Lei Ordinária Municipal nº 4.733, de 04 de dezembro de 2026",
+    "link_detail_backend": "/norma/5375",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos:505.479.176-00 1",
+              [
+                "2026-12-04T15:50:37-03:00",
+                "IPM SISTEMAS LTDA"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5375/lei_no_4733_de_04_de_dezembro_de_2026_pl_307.2026.pdf",
+    "numero": "4733",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-04",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui o mês \"Maio Amarelo\" no Calendário Oficial de Eventos do Município de Itabirito, estabelece diretrizes para a articulação de ações de conscientização e prevenção de sinistros de trânsito, em complementação à Lei Municipal nº 4.589, de 24 de junho de 2026, e à legislação municipal vigente, e dá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-10T07:28:54.416902-03:00",
+    "data_ultima_atualizacao": "2026-12-10T07:28:54.620289-03:00",
+    "ultima_edicao": "2026-12-10T07:26:31.209710-03:00",
+    "tipo": 1,
+    "materia": 26263,
+    "orgao": null,
+    "assuntos": [
+      29,
+      23
+    ],
+    "autores": []
+  },
+  {
+    "id": 5374,
+    "__str__": "Lei Ordinária Municipal nº 4.732, de 04 de dezembro de 2026",
+    "link_detail_backend": "/norma/5374",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos:505.479.176-00 1",
+              [
+                "2026-12-04T15:52:24-03:00",
+                "IPM SISTEMAS LTDA"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5374/lei_no_4732_de_04_de_dezembro_de_2026_pl_311.2026.pdf",
+    "numero": "4732",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-04",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui o Dia Municipal de Conscientização sobre a Osteoporose no Município de Itabirito, inclui a Caminhada pela Conscientização da Prevenção à Osteoporose e dá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-10T07:26:20.236117-03:00",
+    "data_ultima_atualizacao": "2026-12-10T07:26:20.260169-03:00",
+    "ultima_edicao": "2026-12-10T07:26:20.068502-03:00",
+    "tipo": 1,
+    "materia": 26034,
+    "orgao": null,
+    "assuntos": [
+      2
+    ],
+    "autores": []
+  },
+  {
+    "id": 5373,
+    "__str__": "Lei Ordinária Municipal nº 4.731, de 04 de dezembro de 2026",
+    "link_detail_backend": "/norma/5373",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos:505.479.176-00 1",
+              [
+                "2026-12-04T15:53:00-03:00",
+                "IPM SISTEMAS LTDA"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5373/lei_no_4731_de_04_de_dezembro_de_2026_pl_300.2026.pdf",
+    "numero": "4731",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-04",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui o \"Dia do Patrimônio Histórico e Cultural\" no Município de Itabirito e dá outras\nprovidências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-10T07:23:40.156587-03:00",
+    "data_ultima_atualizacao": "2026-12-10T07:23:40.179826-03:00",
+    "ultima_edicao": "2026-12-10T07:23:40.000914-03:00",
+    "tipo": 1,
+    "materia": 25960,
+    "orgao": null,
+    "assuntos": [
+      3
+    ],
+    "autores": []
+  },
+  {
+    "id": 5372,
+    "__str__": "Lei Ordinária Municipal nº 4.730, de 04 de dezembro de 2026",
+    "link_detail_backend": "/norma/5372",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos:505.479.176-00 1",
+              [
+                "2026-12-04T16:54:57-03:00",
+                "IPM SISTEMAS LTDA"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5372/lei_no_4730_de_04_de_dezembro_de_2026_pl_310.2026.pdf",
+    "numero": "4730",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-04",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui o \"Dia Municipal de Conscientização sobre a Menopausa\" no Município de Itabirito e\ndá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-10T07:20:57.372586-03:00",
+    "data_ultima_atualizacao": "2026-12-10T07:20:57.398429-03:00",
+    "ultima_edicao": "2026-12-10T07:20:57.207855-03:00",
+    "tipo": 1,
+    "materia": 26147,
+    "orgao": null,
+    "assuntos": [
+      25,
+      2
+    ],
+    "autores": []
   }
 ]
