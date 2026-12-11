@@ -40902,5 +40902,48 @@
       2
     ],
     "autores": []
+  },
+  {
+    "id": 5376,
+    "__str__": "Lei Ordinária Municipal nº 4.734, de 09 de dezembro de 2026",
+    "link_detail_backend": "/norma/5376",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-12-09T15:36:12-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5376/lei_o_4734_de_09_de_dezembro_de_2026_pl_329.2026.pdf",
+    "numero": "4734",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-09",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui e aprova o Plano Municipal pela Primeira Infância - PMPI, no Município de Itabirito, e dá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-11T06:47:29.779562-03:00",
+    "data_ultima_atualizacao": "2026-12-11T06:47:29.827767-03:00",
+    "ultima_edicao": "2026-12-11T06:47:26.324351-03:00",
+    "tipo": 1,
+    "materia": 26500,
+    "orgao": null,
+    "assuntos": [],
+    "autores": []
   }
 ]
