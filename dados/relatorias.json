@@ -66310,5 +66310,17 @@
     "parlamentar": 186,
     "tipo_fim_relatoria": null,
     "comissao": 1
+  },
+  {
+    "id": 5577,
+    "__str__": "Projeto de Lei Ordinária nº 312 de 2026 - 19/01/2026",
+    "link_detail_backend": "/materia/relatoria/5577",
+    "metadata": {},
+    "data_designacao_relator": "2026-01-19",
+    "data_destituicao_relator": null,
+    "materia": 26145,
+    "parlamentar": 34,
+    "tipo_fim_relatoria": null,
+    "comissao": 4
   }
 ]
