@@ -365,6 +365,13 @@ print(f"  Vínculos existentes: {len(existentes_ma)}")
 
 pares_por_assunto = {}   # id do assunto → set de ids de matéria
 falharam_ass = [int(a["id"]) for a in lista_ass]
+# Desistência antecipada: se os primeiros DESISTIR_APOS assuntos de uma
+# passada falharem todos (nenhum respondeu ainda), o SAPL está inacessível
+# para este servidor — não adianta insistir nos demais. Sem isso, uma rodada
+# com o SAPL fora levava ~1h30 só nesta etapa (44 assuntos × ~1 min, duas
+# vezes). Os assuntos não tentados contam como falha: ficam com os vínculos
+# anteriores, exatamente como já acontecia com quem falhava.
+DESISTIR_APOS = 3
 for passada in range(2):
     if not falharam_ass:
         break
@@ -372,15 +379,26 @@ for passada in range(2):
         print(f"  Repescagem: {len(falharam_ass)} assunto(s) — aguardando 30s...")
         time.sleep(30)
     pendentes, falharam_ass = falharam_ass, []
-    for aid in pendentes:
+    sucessos_passada = 0
+    desistiu = False
+    for idx, aid in enumerate(pendentes):
         dados = get_json(
             f"{BASE_URL}/materia/pesquisar-materia?format=json&materiaassunto__assunto={aid}"
         )
         if not isinstance(dados, dict) or "results" not in dados:
             falharam_ass.append(aid)
+            if sucessos_passada == 0 and len(falharam_ass) >= DESISTIR_APOS:
+                falharam_ass += pendentes[idx + 1:]
+                print(f"  Os primeiros {DESISTIR_APOS} assuntos da passada não responderam — "
+                      f"SAPL inacessível, desistindo dos {len(pendentes) - idx - 1} restantes.")
+                desistiu = True
+                break
             continue
         pares_por_assunto[aid] = {int(r["id"]) for r in dados["results"]}
+        sucessos_passada += 1
         time.sleep(0.5)
+    if desistiu:
+        break
 print(f"  {len(pares_por_assunto)}/{len(lista_ass)} assunto(s) coletado(s)")
 
 if not pares_por_assunto:
