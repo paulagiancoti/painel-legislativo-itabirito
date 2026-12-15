@@ -392,15 +392,15 @@
     "assunto": 8
   },
   {
-    "materia": 26689,
-    "assunto": 8
-  },
-  {
     "materia": 26733,
     "assunto": 8
   },
   {
     "materia": 26739,
+    "assunto": 8
+  },
+  {
+    "materia": 26933,
     "assunto": 8
   },
   {
@@ -596,11 +596,11 @@
     "assunto": 11
   },
   {
-    "materia": 26256,
+    "materia": 26278,
     "assunto": 11
   },
   {
-    "materia": 26278,
+    "materia": 26972,
     "assunto": 11
   },
   {
@@ -708,7 +708,7 @@
     "assunto": 14
   },
   {
-    "materia": 26689,
+    "materia": 26933,
     "assunto": 14
   },
   {
@@ -1648,11 +1648,11 @@
     "assunto": 27
   },
   {
-    "materia": 26689,
+    "materia": 26761,
     "assunto": 27
   },
   {
-    "materia": 26761,
+    "materia": 26933,
     "assunto": 27
   },
   {
@@ -1748,11 +1748,11 @@
     "assunto": 28
   },
   {
-    "materia": 26256,
+    "materia": 26327,
     "assunto": 28
   },
   {
-    "materia": 26327,
+    "materia": 26972,
     "assunto": 28
   },
   {
@@ -3448,15 +3448,15 @@
     "assunto": 44
   },
   {
-    "materia": 26256,
-    "assunto": 44
-  },
-  {
     "materia": 26266,
     "assunto": 44
   },
   {
     "materia": 26326,
+    "assunto": 44
+  },
+  {
+    "materia": 26972,
     "assunto": 44
   },
   {
