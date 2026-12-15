@@ -276,6 +276,10 @@
     "assunto": 1
   },
   {
+    "materia": 26973,
+    "assunto": 1
+  },
+  {
     "materia": 4101,
     "assunto": 3
   },
@@ -1317,6 +1321,10 @@
   },
   {
     "materia": 26768,
+    "assunto": 21
+  },
+  {
+    "materia": 26973,
     "assunto": 21
   },
   {
@@ -3140,6 +3148,10 @@
     "assunto": 43
   },
   {
+    "materia": 26961,
+    "assunto": 43
+  },
+  {
     "materia": 20584,
     "assunto": 44
   },
@@ -3689,6 +3701,10 @@
   },
   {
     "materia": 26454,
+    "assunto": 50
+  },
+  {
+    "materia": 26974,
     "assunto": 50
   },
   {
