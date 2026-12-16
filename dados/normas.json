@@ -40945,5 +40945,367 @@
     "orgao": null,
     "assuntos": [],
     "autores": []
+  },
+  {
+    "id": 5384,
+    "__str__": "Lei Ordinária Municipal nº 4.742, de 14 de dezembro de 2026",
+    "link_detail_backend": "/norma/5384",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-12-14T16:09:10-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5384/lei_4742.pdf",
+    "numero": "4742",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-14",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui diretrizes de incentivo à instalação voluntária de bicicletários em estabelecimentos comerciais no município de Itabirito e dá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-16T10:54:37.841235-03:00",
+    "data_ultima_atualizacao": "2026-12-16T10:54:37.861768-03:00",
+    "ultima_edicao": "2026-12-16T10:54:37.682648-03:00",
+    "tipo": 1,
+    "materia": 26466,
+    "orgao": null,
+    "assuntos": [
+      22,
+      35
+    ],
+    "autores": []
+  },
+  {
+    "id": 5383,
+    "__str__": "Lei Ordinária Municipal nº 4.741, de 14 de dezembro de 2026",
+    "link_detail_backend": "/norma/5383",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-12-14T16:02:10-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5383/lei_4741.pdf",
+    "numero": "4741",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-14",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Dispõe sobre diretrizes de transparência e acesso à informação relativas aos tributos\nmunicipais no âmbito do Município de Itabirito e dá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-16T10:49:32.378696-03:00",
+    "data_ultima_atualizacao": "2026-12-16T10:49:32.398729-03:00",
+    "ultima_edicao": "2026-12-16T10:49:32.205672-03:00",
+    "tipo": 1,
+    "materia": 26454,
+    "orgao": null,
+    "assuntos": [
+      32
+    ],
+    "autores": []
+  },
+  {
+    "id": 5382,
+    "__str__": "Lei Ordinária Municipal nº 4.740, de 14 de dezembro de 2026",
+    "link_detail_backend": "/norma/5382",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-12-14T16:01:24-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5382/lei_4740.pdf",
+    "numero": "4740",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-14",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui o Dia Municipal de Prevenção das Arritmias Cardíacas e Morte Súbita no Município\nde Itabirito, e dá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-16T10:47:34.974391-03:00",
+    "data_ultima_atualizacao": "2026-12-16T10:47:34.993887-03:00",
+    "ultima_edicao": "2026-12-16T10:47:34.818133-03:00",
+    "tipo": 1,
+    "materia": 26405,
+    "orgao": null,
+    "assuntos": [
+      2
+    ],
+    "autores": []
+  },
+  {
+    "id": 5381,
+    "__str__": "Lei Ordinária Municipal nº 4.739, de 14 de dezembro de 2026",
+    "link_detail_backend": "/norma/5381",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-12-14T15:56:42-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5381/lei_4739.pdf",
+    "numero": "4739",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-14",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui o Dia Municipal de Conscientização sobre a Pneumonia no Município de Itabirito, e\ndá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-16T10:45:49.516317-03:00",
+    "data_ultima_atualizacao": "2026-12-16T10:45:49.535919-03:00",
+    "ultima_edicao": "2026-12-16T10:45:49.357019-03:00",
+    "tipo": 1,
+    "materia": 26404,
+    "orgao": null,
+    "assuntos": [
+      2
+    ],
+    "autores": []
+  },
+  {
+    "id": 5380,
+    "__str__": "Lei Ordinária Municipal nº 4.738, de 14 de dezembro de 2026",
+    "link_detail_backend": "/norma/5380",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-12-14T15:57:23-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5380/lei_4738.pdf",
+    "numero": "4738",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-14",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Dispõe sobre diretrizes gerais de incentivo à educação financeira, ao empreendedorismo e\nao conhecimento básico de direitos e deveres no âmbito do Município de Itabirito/MG e dá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-16T10:43:34.610648-03:00",
+    "data_ultima_atualizacao": "2026-12-16T10:43:34.631875-03:00",
+    "ultima_edicao": "2026-12-16T10:43:34.442656-03:00",
+    "tipo": 1,
+    "materia": 26259,
+    "orgao": null,
+    "assuntos": [
+      8
+    ],
+    "autores": []
+  },
+  {
+    "id": 5379,
+    "__str__": "Lei Ordinária Municipal nº 4.737, de 14 de dezembro de 2026",
+    "link_detail_backend": "/norma/5379",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-12-14T14:45:36-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5379/lei_4737.pdf",
+    "numero": "4737",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-14",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Institui o \"Dia Municipal da Merendeira Escolar\" no âmbito do Município de Itabirito, e dá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-16T10:41:02.424268-03:00",
+    "data_ultima_atualizacao": "2026-12-16T10:41:02.443139-03:00",
+    "ultima_edicao": "2026-12-16T10:41:02.269966-03:00",
+    "tipo": 1,
+    "materia": 26320,
+    "orgao": null,
+    "assuntos": [
+      25,
+      8
+    ],
+    "autores": []
+  },
+  {
+    "id": 5378,
+    "__str__": "Lei Ordinária Municipal nº 4.736, de 14 de dezembro de 2026",
+    "link_detail_backend": "/norma/5378",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-12-14T14:46:27-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5378/lei_4736.pdf",
+    "numero": "4736",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-14",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Dispõe sobre a utilização temporária de vias públicas para atividades comunitárias de lazer,\nesporte, cultura e convivência no Município de Itabirito.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-16T10:38:15.044932-03:00",
+    "data_ultima_atualizacao": "2026-12-16T10:38:15.070975-03:00",
+    "ultima_edicao": "2026-12-16T10:38:14.882699-03:00",
+    "tipo": 1,
+    "materia": 26278,
+    "orgao": null,
+    "assuntos": [
+      3,
+      7,
+      14
+    ],
+    "autores": []
+  },
+  {
+    "id": 5377,
+    "__str__": "Lei Ordinária Municipal nº 4.735, de 14 de dezembro de 2026",
+    "link_detail_backend": "/norma/5377",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-12-14T14:47:08-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5377/lei_4735.pdf",
+    "numero": "4735",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-14",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Altera o Art. 6º da Lei Municipal nº 3990, de 21 de novembro de 2023, para modificar a composição do Conselho Municipal de Habitação.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-16T10:34:16.705039-03:00",
+    "data_ultima_atualizacao": "2026-12-16T10:34:16.731896-03:00",
+    "ultima_edicao": "2026-12-16T10:34:16.548263-03:00",
+    "tipo": 1,
+    "materia": 26145,
+    "orgao": null,
+    "assuntos": [],
+    "autores": []
   }
 ]
