@@ -66442,5 +66442,41 @@
     "parlamentar": 34,
     "tipo_fim_relatoria": null,
     "comissao": 4
+  },
+  {
+    "id": 5588,
+    "__str__": "Projeto de Lei Ordinária nº 340 de 2026 - 19/01/2026",
+    "link_detail_backend": "/materia/relatoria/5588",
+    "metadata": {},
+    "data_designacao_relator": "2026-01-19",
+    "data_destituicao_relator": null,
+    "materia": 26961,
+    "parlamentar": 186,
+    "tipo_fim_relatoria": null,
+    "comissao": 1
+  },
+  {
+    "id": 5589,
+    "__str__": "Projeto de Lei Ordinária nº 342 de 2026 - 19/01/2026",
+    "link_detail_backend": "/materia/relatoria/5589",
+    "metadata": {},
+    "data_designacao_relator": "2026-01-19",
+    "data_destituicao_relator": null,
+    "materia": 26974,
+    "parlamentar": 186,
+    "tipo_fim_relatoria": null,
+    "comissao": 1
+  },
+  {
+    "id": 5590,
+    "__str__": "Projeto de Lei Substitutivo nº 332 de 2026 - 19/01/2026",
+    "link_detail_backend": "/materia/relatoria/5590",
+    "metadata": {},
+    "data_designacao_relator": "2026-01-19",
+    "data_destituicao_relator": null,
+    "materia": 26933,
+    "parlamentar": 186,
+    "tipo_fim_relatoria": null,
+    "comissao": 1
   }
 ]
