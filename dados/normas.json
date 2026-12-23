@@ -41307,5 +41307,162 @@
     "orgao": null,
     "assuntos": [],
     "autores": []
+  },
+  {
+    "id": 5388,
+    "__str__": "Lei Ordinária Municipal nº 4.746, de 18 de dezembro de 2026",
+    "link_detail_backend": "/norma/5388",
+    "metadata": {},
+    "texto_integral": null,
+    "numero": "4746",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-18",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Acrescenta dispositivos à Lei Municipal nº 3.945, de 15 de setembro de 2023, para ampliar as garantias de informação, privacidade, respeito e acolhimento humanizado às mulheres e famílias em situação de perda gestacional, óbito fetal ou neonatal no Município de Itabirito.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-23T09:00:10.935639-03:00",
+    "data_ultima_atualizacao": "2026-12-23T09:00:10.937389-03:00",
+    "ultima_edicao": "2026-12-23T08:59:26.316343-03:00",
+    "tipo": 1,
+    "materia": 26535,
+    "orgao": null,
+    "assuntos": [],
+    "autores": []
+  },
+  {
+    "id": 5387,
+    "__str__": "Lei Ordinária Municipal nº 4.745, de 18 de dezembro de 2026",
+    "link_detail_backend": "/norma/5387",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-12-18T17:43:27-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5387/lei_no_4745_de_18_de_dezembro_de_2026_pl_325.2026.pdf",
+    "numero": "4745",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-18",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Dispõe sobre a valorização da saúde vocal e a conscientização quanto à prevenção de distúrbios vocais relacionados ao exercício da docência no Município de Itabirito.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-23T08:57:58.780046-03:00",
+    "data_ultima_atualizacao": "2026-12-23T08:57:58.955646-03:00",
+    "ultima_edicao": "2026-12-23T08:57:20.115529-03:00",
+    "tipo": 1,
+    "materia": 26452,
+    "orgao": null,
+    "assuntos": [],
+    "autores": []
+  },
+  {
+    "id": 5386,
+    "__str__": "Lei Ordinária Municipal nº 4.744, de 18 de dezembro de 2026",
+    "link_detail_backend": "/norma/5386",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-12-18T14:55:07-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5386/lei_no_4744_de_18_de_dezembro_de_2026_pl_314.2026.pdf",
+    "numero": "4744",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-18",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Dispõe sobre a divulgação de informações públicas relativas aos estabelecimentos e empreendimentos do setor gastronômico no Município de Itabirito.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-23T08:55:55.499004-03:00",
+    "data_ultima_atualizacao": "2026-12-23T08:55:55.658810-03:00",
+    "ultima_edicao": "2026-12-23T08:54:40.585729-03:00",
+    "tipo": 1,
+    "materia": 26253,
+    "orgao": null,
+    "assuntos": [],
+    "autores": []
+  },
+  {
+    "id": 5385,
+    "__str__": "Lei Ordinária Municipal nº 4.743, de 15 de dezembro de 2026",
+    "link_detail_backend": "/norma/5385",
+    "metadata": {
+      "signs": {
+        "texto_integral": {
+          "admin": [],
+          "autores": [
+            [
+              "Elio da Mata Santos",
+              [
+                "2026-12-15T14:17:03-03:00",
+                "ICP-Brasil"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "texto_integral": "http://sapl.itabirito.mg.leg.br/media/sapl/public/normajuridica/2026/5385/lei_no_4743_de_15_de_dezembro_de_2026_pl_301.2026.pdf",
+    "numero": "4743",
+    "ano": 2026,
+    "esfera_federacao": "M",
+    "data": "2026-12-15",
+    "data_publicacao": null,
+    "veiculo_publicacao": "",
+    "pagina_inicio_publicacao": null,
+    "pagina_fim_publicacao": null,
+    "ementa": "Dispõe sobre a organização, composição, competências e funcionamento do Conselho Municipal de Desenvolvimento Econômico de Itabirito – CMDE e dá outras providências.",
+    "indexacao": "",
+    "observacao": "",
+    "complemento": false,
+    "data_vigencia": null,
+    "timestamp": "2026-12-23T08:53:08.751703-03:00",
+    "data_ultima_atualizacao": "2026-12-23T08:53:08.970600-03:00",
+    "ultima_edicao": "2026-12-23T08:48:43.431918-03:00",
+    "tipo": 1,
+    "materia": 25908,
+    "orgao": null,
+    "assuntos": [],
+    "autores": []
   }
 ]

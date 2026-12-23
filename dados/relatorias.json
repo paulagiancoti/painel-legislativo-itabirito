@@ -66478,5 +66478,89 @@
     "parlamentar": 186,
     "tipo_fim_relatoria": null,
     "comissao": 1
+  },
+  {
+    "id": 5591,
+    "__str__": "Projeto de Emenda a Lei Orgânica Municipal nº 2 de 2026 - 21/12/2026",
+    "link_detail_backend": "/materia/relatoria/5591",
+    "metadata": {},
+    "data_designacao_relator": "2026-12-21",
+    "data_destituicao_relator": null,
+    "materia": 26526,
+    "parlamentar": 187,
+    "tipo_fim_relatoria": null,
+    "comissao": 4
+  },
+  {
+    "id": 5592,
+    "__str__": "Veto do Prefeito nº 33 de 2026 - 14/12/2026",
+    "link_detail_backend": "/materia/relatoria/5592",
+    "metadata": {},
+    "data_designacao_relator": "2026-12-14",
+    "data_destituicao_relator": null,
+    "materia": 26889,
+    "parlamentar": 185,
+    "tipo_fim_relatoria": null,
+    "comissao": 21
+  },
+  {
+    "id": 5593,
+    "__str__": "Projeto de Lei Ordinária nº 340 de 2026 - 19/01/2026",
+    "link_detail_backend": "/materia/relatoria/5593",
+    "metadata": {},
+    "data_designacao_relator": "2026-01-19",
+    "data_destituicao_relator": null,
+    "materia": 26961,
+    "parlamentar": 23,
+    "tipo_fim_relatoria": null,
+    "comissao": 8
+  },
+  {
+    "id": 5594,
+    "__str__": "Projeto de Lei Substitutivo nº 332 de 2026 - 19/01/2026",
+    "link_detail_backend": "/materia/relatoria/5594",
+    "metadata": {},
+    "data_designacao_relator": "2026-01-19",
+    "data_destituicao_relator": null,
+    "materia": 26933,
+    "parlamentar": 187,
+    "tipo_fim_relatoria": null,
+    "comissao": 11
+  },
+  {
+    "id": 5595,
+    "__str__": "Projeto de Lei Ordinária nº 342 de 2026 - 19/01/2026",
+    "link_detail_backend": "/materia/relatoria/5595",
+    "metadata": {},
+    "data_designacao_relator": "2026-01-19",
+    "data_destituicao_relator": null,
+    "materia": 26974,
+    "parlamentar": 27,
+    "tipo_fim_relatoria": null,
+    "comissao": 2
+  },
+  {
+    "id": 5596,
+    "__str__": "Projeto de Lei Ordinária nº 342 de 2026 - 19/01/2026",
+    "link_detail_backend": "/materia/relatoria/5596",
+    "metadata": {},
+    "data_designacao_relator": "2026-01-19",
+    "data_destituicao_relator": null,
+    "materia": 26974,
+    "parlamentar": 34,
+    "tipo_fim_relatoria": null,
+    "comissao": 2
+  },
+  {
+    "id": 5597,
+    "__str__": "Projeto de Lei Ordinária nº 342 de 2026 - 19/01/2026",
+    "link_detail_backend": "/materia/relatoria/5597",
+    "metadata": {},
+    "data_designacao_relator": "2026-01-19",
+    "data_destituicao_relator": null,
+    "materia": 26974,
+    "parlamentar": 188,
+    "tipo_fim_relatoria": null,
+    "comissao": 2
   }
 ]
