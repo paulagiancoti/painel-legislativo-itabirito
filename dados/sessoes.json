@@ -17233,5 +17233,33 @@
     "sessao_legislativa": 72,
     "legislatura": 41,
     "correspondencias": []
+  },
+  {
+    "id": 615,
+    "__str__": "1ª Sessão Posse da 3ª Sessão Legislativa da 22ª Legislatura",
+    "link_detail_backend": "/sessao/615",
+    "metadata": {},
+    "cod_andamento_sessao": null,
+    "painel_aberto": false,
+    "data_inicio": "2027-01-04",
+    "hora_inicio": "10:00",
+    "hora_fim": "",
+    "numero": 1,
+    "data_fim": "2027-01-04",
+    "url_audio": "",
+    "url_video": "",
+    "upload_pauta": null,
+    "upload_ata": null,
+    "upload_anexo": null,
+    "iniciada": true,
+    "finalizada": false,
+    "interativa": false,
+    "tema_solene": "",
+    "data_ultima_atualizacao": "2026-12-30T12:57:43.270114-03:00",
+    "publicar_pauta": false,
+    "tipo": 4,
+    "sessao_legislativa": 73,
+    "legislatura": 41,
+    "correspondencias": []
   }
 ]
